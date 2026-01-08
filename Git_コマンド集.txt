@@ -34,8 +34,7 @@
 
 ・git commit　：　ローカルリポジトリにコミット
 
-
-・git statusadd　：　
+・git status　：　自分のブランチとマスターとの差分があるかを表示
 
 ・git log　：　コミット履歴が表示される
 
