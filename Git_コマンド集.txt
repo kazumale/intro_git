@@ -33,7 +33,7 @@
 ・git commit　：　ローカルリポジトリにコミット
 
 
-・git status　：　
+・git statusadd　：　
 
 ---------------------------
 viエディタ
